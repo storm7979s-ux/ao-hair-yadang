@@ -444,6 +444,13 @@
     html{scroll-behavior:auto}
     *{transition:none !important}
   }
+
+  .area-guides-intro{margin:0 0 14px;font-size:13px;color:var(--ink-soft);line-height:1.7}
+  .area-group{margin-top:16px}
+  .area-group-title{margin:0 0 9px;font-size:13px;font-weight:700;letter-spacing:.02em;color:var(--accent-ink)}
+  .area-chips{display:flex;flex-wrap:wrap;gap:7px}
+  .area-chip{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:999px;background:var(--surface);border:1px solid var(--line);font-size:12.5px;font-weight:600;color:var(--ink);text-decoration:none;line-height:1.35;-webkit-tap-highlight-color:transparent}
+  .area-chip:active{background:var(--beige)}
 </style>
 </head>
 <body>
@@ -753,6 +760,60 @@
           <span class="g-title"><span data-i18n="g5_title">야당역 남자펌 · 다운펌 · 애즈펌 · 댄디컷</span><span class="g-arrow" aria-hidden="true">→</span></span>
           <span class="g-desc" data-i18n="g5_desc">리뷰 태그 애즈펌 11건·댄디컷 12건 · 스타일 해시태그 다운펌 7건. 맨즈 전문 보화 실장.</span>
         </a>
+      </div>
+    </section>
+
+
+    <!-- AREA GUIDES (30 pages) -->
+    <section id="area-guides" aria-labelledby="areaGuidesTitle">
+      <div class="sec-head">
+        <p class="kicker" data-i18n="kicker_area_guides">지역·시술별 안내</p>
+        <h2 class="sec-title" id="areaGuidesTitle" data-i18n="title_area_guides">지역·시술별 안내 전체 보기 (30페이지)</h2>
+      </div>
+      <p class="area-guides-intro" data-i18n="area_guides_intro">야당역·운정·인근 마을별 시술 안내 29개 페이지와 메인 페이지를 합쳐 총 30개 페이지입니다. 동네와 시술 조합으로 찾아보세요.</p>
+      <div class="area-group">
+        <h3 class="area-group-title" data-i18n="area_group_yadang">야당역 핵심 시술</h3>
+        <div class="area-chips">
+          <a class="area-chip" href="layered-perm/"><span data-i18n="ag_layered_perm">야당역 레이어드펌 · 하이레이어드</span></a>
+          <a class="area-chip" href="heat-perm/"><span data-i18n="ag_heat_perm">야당역 열펌 · 그레이스펌 · CS컬펌</span></a>
+          <a class="area-chip" href="bob-perm/"><span data-i18n="ag_bob_perm">야당역 단발펌 · 중단발 · 태슬컷</span></a>
+          <a class="area-chip" href="hippie-perm/"><span data-i18n="ag_hippie_perm">야당역 히피펌 · 젤리펌</span></a>
+          <a class="area-chip" href="mens-hair/"><span data-i18n="ag_mens_hair">야당역 남자펌 · 다운펌 · 애즈펌</span></a>
+          <a class="area-chip" href="yadang-layered-cut/"><span data-i18n="ag_yadang_layered_cut">야당역 레이어드컷</span></a>
+          <a class="area-chip" href="yadang-ash-brown/"><span data-i18n="ag_yadang_ash_brown">야당역 애쉬브라운 염색</span></a>
+          <a class="area-chip" href="yadang-root-color/"><span data-i18n="ag_yadang_root_color">야당역 뿌리염색 · 엘로이</span></a>
+          <a class="area-chip" href="yadang-volume-magic/"><span data-i18n="ag_yadang_volume_magic">야당역 매직 · 볼륨매직</span></a>
+          <a class="area-chip" href="yadang-clinic/"><span data-i18n="ag_yadang_clinic">야당역 두피 · 시세이도 클리닉</span></a>
+          <a class="area-chip" href="yadang-tassel-cut/"><span data-i18n="ag_yadang_tassel_cut">야당역 태슬컷 · 중단발 레이어드</span></a>
+        </div>
+      </div>
+      <div class="area-group">
+        <h3 class="area-group-title" data-i18n="area_group_unjeong">운정 생활권</h3>
+        <div class="area-chips">
+          <a class="area-chip" href="unjeong-layered-perm/"><span data-i18n="ag_unjeong_layered_perm">운정 레이어드펌</span></a>
+          <a class="area-chip" href="unjeong-layered-cut/"><span data-i18n="ag_unjeong_layered_cut">운정 레이어드컷</span></a>
+          <a class="area-chip" href="unjeong-heat-perm/"><span data-i18n="ag_unjeong_heat_perm">운정 열펌 · 그레이스펌</span></a>
+          <a class="area-chip" href="unjeong-bob-perm/"><span data-i18n="ag_unjeong_bob_perm">운정 단발펌 · 태슬컷</span></a>
+          <a class="area-chip" href="unjeong-mens-perm/"><span data-i18n="ag_unjeong_mens_perm">운정 남자펌 · 다운펌 · 애즈펌</span></a>
+          <a class="area-chip" href="unjeong-hair-color/"><span data-i18n="ag_unjeong_hair_color">운정 애쉬브라운 · 전체염색</span></a>
+        </div>
+      </div>
+      <div class="area-group">
+        <h3 class="area-group-title" data-i18n="area_group_nearby">인근 동네·마을·역</h3>
+        <div class="area-chips">
+          <a class="area-chip" href="yadang-dong-salon/"><span data-i18n="ag_yadang_dong_salon">파주 야당동 미용실 추천</span></a>
+          <a class="area-chip" href="tanhyun-layered-perm/"><span data-i18n="ag_tanhyun_layered_perm">탄현 레이어드펌</span></a>
+          <a class="area-chip" href="tanhyun-mens-hair/"><span data-i18n="ag_tanhyun_mens_hair">탄현 남자펌 · 다운펌</span></a>
+          <a class="area-chip" href="hanbit-layered-perm/"><span data-i18n="ag_hanbit_layered_perm">한빛마을 레이어드펌</span></a>
+          <a class="area-chip" href="hanbit-bob-perm/"><span data-i18n="ag_hanbit_bob_perm">한빛마을 단발펌 · 태슬컷</span></a>
+          <a class="area-chip" href="hanbit-mens-hair/"><span data-i18n="ag_hanbit_mens_hair">한빛마을 남자펌 · 다운펌</span></a>
+          <a class="area-chip" href="garam-layered-perm/"><span data-i18n="ag_garam_layered_perm">가람마을 레이어드펌</span></a>
+          <a class="area-chip" href="garam-heat-perm/"><span data-i18n="ag_garam_heat_perm">가람마을 열펌 · 그레이스펌</span></a>
+          <a class="area-chip" href="haesol-layered-perm/"><span data-i18n="ag_haesol_layered_perm">해솔마을 레이어드펌</span></a>
+          <a class="area-chip" href="haesol-color/"><span data-i18n="ag_haesol_color">해솔마을 애쉬브라운 · 뿌리염색</span></a>
+          <a class="area-chip" href="unjeong-station-salon/"><span data-i18n="ag_unjeong_station_salon">운정역 근처 미용실 추천</span></a>
+          <a class="area-chip" href="unjeong-station-layered-perm/"><span data-i18n="ag_unjeong_station_layered_perm">운정역 레이어드펌 · 열펌</span></a>
+        </div>
       </div>
     </section>
 
@@ -1114,7 +1175,42 @@
       g4_title: "야당역 히피펌 · 젤리펌",
       g4_desc: "리뷰 태그 히피펌(젤리펌) 57건 · 스타일 해시태그 19건. 열펌 전문가 지훈 실장·지유 실장·보화 실장.",
       g5_title: "야당역 남자펌 · 다운펌 · 애즈펌 · 댄디컷",
-      g5_desc: "리뷰 태그 애즈펌 11건·댄디컷 12건 · 스타일 해시태그 다운펌 7건. 맨즈 전문 보화 실장."
+      g5_desc: "리뷰 태그 애즈펌 11건·댄디컷 12건 · 스타일 해시태그 다운펌 7건. 맨즈 전문 보화 실장.",
+      kicker_area_guides: "지역·시술별 안내",
+      title_area_guides: "지역·시술별 안내 전체 보기 (30페이지)",
+      area_guides_intro: "야당역·운정·인근 마을별 시술 안내 29개 페이지와 메인 페이지를 합쳐 총 30개 페이지입니다. 동네와 시술 조합으로 찾아보세요.",
+      area_group_yadang: "야당역 핵심 시술",
+      area_group_unjeong: "운정 생활권",
+      area_group_nearby: "인근 동네·마을·역",
+      ag_layered_perm: "야당역 레이어드펌 · 하이레이어드",
+      ag_heat_perm: "야당역 열펌 · 그레이스펌 · CS컬펌",
+      ag_bob_perm: "야당역 단발펌 · 중단발 · 태슬컷",
+      ag_hippie_perm: "야당역 히피펌 · 젤리펌",
+      ag_mens_hair: "야당역 남자펌 · 다운펌 · 애즈펌",
+      ag_yadang_layered_cut: "야당역 레이어드컷",
+      ag_yadang_ash_brown: "야당역 애쉬브라운 염색",
+      ag_yadang_root_color: "야당역 뿌리염색 · 엘로이",
+      ag_yadang_volume_magic: "야당역 매직 · 볼륨매직",
+      ag_yadang_clinic: "야당역 두피 · 시세이도 클리닉",
+      ag_yadang_tassel_cut: "야당역 태슬컷 · 중단발 레이어드",
+      ag_unjeong_layered_perm: "운정 레이어드펌",
+      ag_unjeong_layered_cut: "운정 레이어드컷",
+      ag_unjeong_heat_perm: "운정 열펌 · 그레이스펌",
+      ag_unjeong_bob_perm: "운정 단발펌 · 태슬컷",
+      ag_unjeong_mens_perm: "운정 남자펌 · 다운펌 · 애즈펌",
+      ag_unjeong_hair_color: "운정 애쉬브라운 · 전체염색",
+      ag_yadang_dong_salon: "파주 야당동 미용실 추천",
+      ag_tanhyun_layered_perm: "탄현 레이어드펌",
+      ag_tanhyun_mens_hair: "탄현 남자펌 · 다운펌",
+      ag_hanbit_layered_perm: "한빛마을 레이어드펌",
+      ag_hanbit_bob_perm: "한빛마을 단발펌 · 태슬컷",
+      ag_hanbit_mens_hair: "한빛마을 남자펌 · 다운펌",
+      ag_garam_layered_perm: "가람마을 레이어드펌",
+      ag_garam_heat_perm: "가람마을 열펌 · 그레이스펌",
+      ag_haesol_layered_perm: "해솔마을 레이어드펌",
+      ag_haesol_color: "해솔마을 애쉬브라운 · 뿌리염색",
+      ag_unjeong_station_salon: "운정역 근처 미용실 추천",
+      ag_unjeong_station_layered_perm: "운정역 레이어드펌 · 열펌"
     },
     en: {
       lang_nav: 'Language',
@@ -1316,7 +1412,42 @@
       g4_title: "Yadang Hippie Perm · Jelly Perm",
       g4_desc: "Review tag hippie perm (jelly perm) 57 · style hashtag 19. Jihoon, Jiyu, Bohwa.",
       g5_title: "Yadang Men's Perm · Down Perm · As Perm · Dandy Cut",
-      g5_desc: "Review tag as perm 11 · dandy cut 12 · style hashtag down perm 7. Men's specialist Manager Bohwa."
+      g5_desc: "Review tag as perm 11 · dandy cut 12 · style hashtag down perm 7. Men's specialist Manager Bohwa.",
+      kicker_area_guides: "Area Guides",
+      title_area_guides: "Browse all area × service guides (30 pages)",
+      area_guides_intro: "29 area and service pages for Yadang Station, Unjeong and nearby villages, plus the main page — 30 pages in total. Find a guide by neighborhood and service.",
+      area_group_yadang: "Yadang Station — signature services",
+      area_group_unjeong: "Unjeong area",
+      area_group_nearby: "Nearby neighborhoods, villages & stations",
+      ag_layered_perm: "Yadang Layered Perm · High-layered",
+      ag_heat_perm: "Yadang Heat Perm · Grace · CS Curl",
+      ag_bob_perm: "Yadang Bob Perm · Medium · Tassel Cut",
+      ag_hippie_perm: "Yadang Hippie Perm · Jelly Perm",
+      ag_mens_hair: "Yadang Men's Perm · Down · As Perm",
+      ag_yadang_layered_cut: "Yadang Layered Cut",
+      ag_yadang_ash_brown: "Yadang Ash Brown Color",
+      ag_yadang_root_color: "Yadang Root Color · Eloy",
+      ag_yadang_volume_magic: "Yadang Magic · Volume Magic",
+      ag_yadang_clinic: "Yadang Scalp · Shiseido Clinic",
+      ag_yadang_tassel_cut: "Yadang Tassel Cut · Medium Layered",
+      ag_unjeong_layered_perm: "Unjeong Layered Perm",
+      ag_unjeong_layered_cut: "Unjeong Layered Cut",
+      ag_unjeong_heat_perm: "Unjeong Heat Perm · Grace Perm",
+      ag_unjeong_bob_perm: "Unjeong Bob Perm · Tassel Cut",
+      ag_unjeong_mens_perm: "Unjeong Men's Perm · Down · As Perm",
+      ag_unjeong_hair_color: "Unjeong Ash Brown · Full Color",
+      ag_yadang_dong_salon: "Yadang-dong Hair Salon (Paju)",
+      ag_tanhyun_layered_perm: "Tanhyeon Layered Perm",
+      ag_tanhyun_mens_hair: "Tanhyeon Men's Perm · Down Perm",
+      ag_hanbit_layered_perm: "Hanbit Village Layered Perm",
+      ag_hanbit_bob_perm: "Hanbit Village Bob Perm · Tassel Cut",
+      ag_hanbit_mens_hair: "Hanbit Village Men's Perm · Down Perm",
+      ag_garam_layered_perm: "Garam Village Layered Perm",
+      ag_garam_heat_perm: "Garam Village Heat Perm · Grace Perm",
+      ag_haesol_layered_perm: "Haesol Village Layered Perm",
+      ag_haesol_color: "Haesol Village Ash Brown · Root Color",
+      ag_unjeong_station_salon: "Hair Salon near Unjeong Station",
+      ag_unjeong_station_layered_perm: "Unjeong Station Layered · Heat Perm"
     },
     ja: {
       lang_nav: '言語',
@@ -1518,7 +1649,42 @@
       g4_title: "ヤダン駅 ヒッピーパーマ・ジェリーパーマ",
       g4_desc: "レビュータグ「ヒッピーパーマ（ジェリーパーマ）」57件・スタイルタグ19件。ジフン・ジユ・ボファ。",
       g5_title: "ヤダン駅 メンズパーマ・ダウンパーマ・アズパーマ・ダンディカット",
-      g5_desc: "レビュータグ アズパーマ11件・ダンディカット12件・スタイルタグ ダウンパーマ7件。メンズ専門ボファ実長。"
+      g5_desc: "レビュータグ アズパーマ11件・ダンディカット12件・スタイルタグ ダウンパーマ7件。メンズ専門ボファ実長。",
+      kicker_area_guides: "エリア別ガイド",
+      title_area_guides: "地域×施術ガイドをすべて見る（30ページ）",
+      area_guides_intro: "ヤダン駅・ウンジョン・近隣の村ごとの施術ガイド29ページとメインページ、合わせて30ページです。地域と施術の組み合わせで探せます。",
+      area_group_yadang: "ヤダン駅 主要施術",
+      area_group_unjeong: "ウンジョン生活圏",
+      area_group_nearby: "近隣の町・村・駅",
+      ag_layered_perm: "ヤダン駅 レイヤーパーマ・ハイレイヤー",
+      ag_heat_perm: "ヤダン駅 熱パーマ・グレース・CSカール",
+      ag_bob_perm: "ヤダン駅 ボブパーマ・ミディアム・テッセルカット",
+      ag_hippie_perm: "ヤダン駅 ヒッピーパーマ・ジェリーパーマ",
+      ag_mens_hair: "ヤダン駅 メンズパーマ・ダウン・アズパーマ",
+      ag_yadang_layered_cut: "ヤダン駅 レイヤーカット",
+      ag_yadang_ash_brown: "ヤダン駅 アッシュブラウンカラー",
+      ag_yadang_root_color: "ヤダン駅 根元カラー・エルロイ",
+      ag_yadang_volume_magic: "ヤダン駅 マジック・ボリュームマジック",
+      ag_yadang_clinic: "ヤダン駅 頭皮・資生堂クリニック",
+      ag_yadang_tassel_cut: "ヤダン駅 テッセルカット・ミディアムレイヤー",
+      ag_unjeong_layered_perm: "ウンジョン レイヤーパーマ",
+      ag_unjeong_layered_cut: "ウンジョン レイヤーカット",
+      ag_unjeong_heat_perm: "ウンジョン 熱パーマ・グレースパーマ",
+      ag_unjeong_bob_perm: "ウンジョン ボブパーマ・テッセルカット",
+      ag_unjeong_mens_perm: "ウンジョン メンズパーマ・ダウン・アズパーマ",
+      ag_unjeong_hair_color: "ウンジョン アッシュブラウン・全体カラー",
+      ag_yadang_dong_salon: "パジュ ヤダン洞 美容室",
+      ag_tanhyun_layered_perm: "タンヒョン レイヤーパーマ",
+      ag_tanhyun_mens_hair: "タンヒョン メンズパーマ・ダウンパーマ",
+      ag_hanbit_layered_perm: "ハンビッ村 レイヤーパーマ",
+      ag_hanbit_bob_perm: "ハンビッ村 ボブパーマ・テッセルカット",
+      ag_hanbit_mens_hair: "ハンビッ村 メンズパーマ・ダウンパーマ",
+      ag_garam_layered_perm: "カラム村 レイヤーパーマ",
+      ag_garam_heat_perm: "カラム村 熱パーマ・グレースパーマ",
+      ag_haesol_layered_perm: "ヘソル村 レイヤーパーマ",
+      ag_haesol_color: "ヘソル村 アッシュブラウン・根元カラー",
+      ag_unjeong_station_salon: "ウンジョン駅近くの美容室",
+      ag_unjeong_station_layered_perm: "ウンジョン駅 レイヤーパーマ・熱パーマ"
     }
   };
 
