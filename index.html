@@ -18,6 +18,12 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="에이오헤어 야당역점 | 파주 야당동 미용실 · 열펌 · 레이어드펌 · 예약 안내">
 <meta name="twitter:description" content="파주 야당동 야당역 인근 에이오헤어 야당역점. 레이어드컷·열펌·뿌리염색·시세이도 클리닉 1:1 시술. 여성컷 25,000원, 열펌 150,000원부터, 무료 주차.">
+<meta property="og:image" content="https://storm7979s-ux.github.io/ao-hair-yadang/images/style-main-1.webp">
+<meta property="og:image:width" content="672">
+<meta property="og:image:height" content="900">
+<meta property="og:image:alt" content="화이트 가디건 차림의 긴머리 레이어드 C컬·S컬펌 스타일 — 에이오헤어 야당역점">
+<meta name="twitter:image" content="https://storm7979s-ux.github.io/ao-hair-yadang/images/style-main-1.webp">
+<meta name="twitter:image:alt" content="화이트 가디건 차림의 긴머리 레이어드 C컬·S컬펌 스타일 — 에이오헤어 야당역점">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -31,6 +37,7 @@
   "alternateName": ["A:O HAIR Yadang Station", "AO Hair Yadang", "에이오헤어 야당점"],
   "description": "경기도 파주시 야당동 야당역 인근(삼융시네마 2층 210호)에 위치한 1:1 맞춤 미용실. 레이어드컷, 레이어드펌, 하이레이어드 C컬펌, 열펌, 일반펌, 뿌리염색, 시세이도 클리닉 등을 시술합니다.",
   "url": "https://storm7979s-ux.github.io/ao-hair-yadang/",
+  "image": "https://storm7979s-ux.github.io/ao-hair-yadang/images/style-main-1.webp",
   "telephone": "+82-31-935-6555",
   "address": {
     "@type": "PostalAddress",
@@ -410,6 +417,19 @@
   .g-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14.5px;font-weight:700;letter-spacing:-.01em;line-height:1.45}
   .g-arrow{flex:none;color:var(--accent);font-weight:700}
   .g-desc{display:block;margin-top:4px;font-size:12.3px;color:var(--ink-soft);line-height:1.6}
+
+  /* ---------- style gallery ---------- */
+  .style-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .style-grid.single{grid-template-columns:minmax(0,340px);justify-content:center}
+  .style-card{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 8px 20px rgba(30,28,26,.04)}
+  .style-card img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:top center;background:var(--beige)}
+  .style-card figcaption{padding:10px 11px 12px;font-size:12.5px;line-height:1.5;color:var(--ink-soft)}
+  .style-tag{display:inline-block;margin-bottom:4px;padding:2px 8px;border-radius:999px;background:var(--beige);color:var(--accent-ink);font-size:10.5px;font-weight:700;letter-spacing:.02em}
+  .style-cap{display:block;font-weight:600;color:var(--ink);font-size:13px;letter-spacing:-.01em;line-height:1.45}
+  .style-card.wide{grid-column:1/-1;display:grid;grid-template-columns:42% 1fr;align-items:center}
+  .style-card.wide img{height:auto;aspect-ratio:3/4}
+  .style-card.wide figcaption{padding:14px}
+  .styles-note{margin:11px 4px 0;font-size:12px;color:var(--ink-soft);line-height:1.6}
   @media (min-width:720px){
     body{padding-bottom:0}
     .mobile-cta{display:none}
@@ -465,6 +485,33 @@
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
         <span data-i18n="trust_note">남겨주신 연락처(인스타그램 DM·왓츠앱·이메일·전화)로 회신드립니다. 영어·일본어 문의도 환영하며, 회신에는 번역 앱을 함께 사용할 수 있습니다.</span>
       </div>
+    </section>
+
+    <!-- STYLE GALLERY -->
+    <section id="styles" aria-labelledby="stylesTitle">
+      <div class="sec-head">
+        <p class="kicker" data-i18n="kicker_styles">대표 스타일</p>
+        <h2 class="sec-title" id="stylesTitle" data-i18n="title_styles">시술 스타일 갤러리</h2>
+      </div>
+      <div class="style-grid">
+        <figure class="style-card">
+          <img src="images/style-main-1.webp" alt="화이트 가디건 차림의 긴머리 레이어드 C컬·S컬펌 스타일 — 에이오헤어 야당역점" data-i18n-alt="style1_alt" width="672" height="900" loading="eager" fetchpriority="high" decoding="async">
+          <figcaption><span class="style-tag" data-i18n="style1_tag">레이어드펌</span><span class="style-cap" data-i18n="style1_cap">긴머리 레이어드 C컬·S컬펌</span></figcaption>
+        </figure>
+        <figure class="style-card">
+          <img src="images/style-main-2.webp" alt="아이보리 터틀넥 차림의 긴머리 그레이스펌(열펌) 스타일 — 에이오헤어 야당역점" data-i18n-alt="style2_alt" width="672" height="900" loading="lazy" decoding="async">
+          <figcaption><span class="style-tag" data-i18n="style2_tag">그레이스펌</span><span class="style-cap" data-i18n="style2_cap">긴머리 그레이스펌(열펌)</span></figcaption>
+        </figure>
+        <figure class="style-card">
+          <img src="images/style-main-3.webp" alt="웨이브가 들어간 단발펌·태슬컷 스타일 — 에이오헤어 야당역점" data-i18n-alt="style3_alt" width="672" height="900" loading="lazy" decoding="async">
+          <figcaption><span class="style-tag" data-i18n="style3_tag">단발펌 · 태슬컷</span><span class="style-cap" data-i18n="style3_cap">웨이브 단발펌·태슬컷</span></figcaption>
+        </figure>
+        <figure class="style-card">
+          <img src="images/style-main-4.webp" alt="남자 애즈펌·다운펌 스타일 — 에이오헤어 야당역점" data-i18n-alt="style4_alt" width="672" height="900" loading="lazy" decoding="async">
+          <figcaption><span class="style-tag" data-i18n="style4_tag">남자펌</span><span class="style-cap" data-i18n="style4_cap">남자 애즈펌·다운펌</span></figcaption>
+        </figure>
+      </div>
+      <p class="styles-note" data-i18n="styles_note">스타일 참고 이미지이며, 시술 결과는 모발 상태와 기장에 따라 달라질 수 있습니다.</p>
     </section>
 
     <!-- ABOUT -->
@@ -947,6 +994,21 @@
       btn_naver: '네이버 예약',
       footer_line: '야당역 · 경기도 파주시',
       footer_note: '회신에는 번역 앱을 함께 사용할 수 있습니다.',
+      kicker_styles: '대표 스타일',
+      title_styles: '시술 스타일 갤러리',
+      styles_note: '스타일 참고 이미지이며, 시술 결과는 모발 상태와 기장에 따라 달라질 수 있습니다.',
+      style1_tag: '레이어드펌',
+      style1_cap: '긴머리 레이어드 C컬·S컬펌',
+      style1_alt: '화이트 가디건 차림의 긴머리 레이어드 C컬·S컬펌 스타일 — 에이오헤어 야당역점',
+      style2_tag: '그레이스펌',
+      style2_cap: '긴머리 그레이스펌(열펌)',
+      style2_alt: '아이보리 터틀넥 차림의 긴머리 그레이스펌(열펌) 스타일 — 에이오헤어 야당역점',
+      style3_tag: '단발펌 · 태슬컷',
+      style3_cap: '웨이브 단발펌·태슬컷',
+      style3_alt: '웨이브가 들어간 단발펌·태슬컷 스타일 — 에이오헤어 야당역점',
+      style4_tag: '남자펌',
+      style4_cap: '남자 애즈펌·다운펌',
+      style4_alt: '남자 애즈펌·다운펌 스타일 — 에이오헤어 야당역점',
       cat_cut: "컷",
       cat_basic_perm: "일반펌",
       cat_heat_perm: "열펌",
@@ -1134,6 +1196,21 @@
       btn_naver: 'Naver Booking',
       footer_line: 'Yadang Station · Paju, Korea',
       footer_note: 'Inquiry replies may be sent with the help of a translation app.',
+      kicker_styles: 'Signature Styles',
+      title_styles: 'Style Gallery',
+      styles_note: 'Style reference images; results may vary with hair condition and length.',
+      style1_tag: 'Layered Perm',
+      style1_cap: 'Long layered C-curl & S-curl perm',
+      style1_alt: 'Long layered C-curl and S-curl perm with a white cardigan — A:O HAIR Yadang Station',
+      style2_tag: 'Grace Perm',
+      style2_cap: 'Long grace perm (heat perm)',
+      style2_alt: 'Long grace heat perm with an ivory turtleneck — A:O HAIR Yadang Station',
+      style3_tag: 'Bob Perm · Tassel Cut',
+      style3_cap: 'Wavy bob perm and tassel cut',
+      style3_alt: 'Wavy bob perm and tassel cut — A:O HAIR Yadang Station',
+      style4_tag: "Men's Perm",
+      style4_cap: "Men's as-perm and down perm",
+      style4_alt: "Men's as-perm and down perm — A:O HAIR Yadang Station",
       cat_cut: "Cut",
       cat_basic_perm: "Basic Perm",
       cat_heat_perm: "Heat Perm",
@@ -1321,6 +1398,21 @@
       btn_naver: 'Naver予約',
       footer_line: 'ヤダン駅 · 韓国・パジュ',
       footer_note: '返信には翻訳アプリを使用する場合があります。',
+      kicker_styles: '代表スタイル',
+      title_styles: 'スタイルギャラリー',
+      styles_note: 'スタイル参考イメージです。仕上がりは髪質や長さにより異なる場合があります。',
+      style1_tag: 'レイヤーパーマ',
+      style1_cap: 'ロング レイヤー Cカール・Sカールパーマ',
+      style1_alt: '白いカーディガンのロング レイヤー Cカール・Sカールパーマ — A:O HAIR ヤダン駅店',
+      style2_tag: 'グレースパーマ',
+      style2_cap: 'ロング グレースパーマ（熱パーマ）',
+      style2_alt: 'アイボリーのタートルネック ロング グレースパーマ — A:O HAIR ヤダン駅店',
+      style3_tag: 'ボブパーマ・タッセルカット',
+      style3_cap: 'ウェーブ ボブパーマ・タッセルカット',
+      style3_alt: 'ウェーブのあるボブパーマ・タッセルカット — A:O HAIR ヤダン駅店',
+      style4_tag: 'メンズパーマ',
+      style4_cap: 'メンズ アズパーマ・ダウンパーマ',
+      style4_alt: 'メンズ アズパーマ・ダウンパーマ — A:O HAIR ヤダン駅店',
       cat_cut: "カット",
       cat_basic_perm: "ベーシックパーマ",
       cat_heat_perm: "熱パーマ",
