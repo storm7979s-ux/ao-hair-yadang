@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://storm7979s-ux.github.io/ao-hair-yadang/sitemap.xml
