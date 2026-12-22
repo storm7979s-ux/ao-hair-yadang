@@ -1,4 +1,41 @@
+# robots.txt — 에이오헤어 야당역점 (A:O HAIR Yadang) GEO official site
+# https://storm7979s-ux.github.io/ao-hair-yadang/
+
 User-agent: *
+Allow: /
+
+# AI search / AI answer crawlers — explicitly allowed
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
 Allow: /
 
 Sitemap: https://storm7979s-ux.github.io/ao-hair-yadang/sitemap.xml
