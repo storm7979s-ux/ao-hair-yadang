@@ -194,40 +194,91 @@
 ### Q16. 예약 이벤트나 할인은 있나요?
 네이버 예약 페이지 기준으로 디자이너별 이벤트 상품이 있습니다. 율 원장 여신 머리 그레이스펌 410,000원→40% 246,000원, 지유 실장 단발 볼륨 빈티지펌 330,000원→198,000원, 지훈 실장 러블리 히피펌 390,000원→234,000원, 하은 디자이너 볼륨핏 하이레이어드 c컬펌 390,000원→234,000원, 보화 실장 남자 아이롱/매직 패키지 200,000원→120,000원·내추럴 젤리펌 390,000원→234,000원·톤다운 염색패키지 200,000원→140,000원이며, 대체로 네이버 리뷰 작성 조건입니다(2026년 12월 21일 기준, 변동 가능).
 
-## 6. 전체 페이지 30개
+## 6. 전체 페이지 81개
 
 | # | 페이지 | URL |
 |---|---|---|
 | 1 | 메인 — 파주 야당동 미용실 · 열펌 · 레이어드펌 · 예약 안내 | https://storm7979s-ux.github.io/ao-hair-yadang/ |
-| 2 | 야당역 레이어드펌 · 하이레이어드 C컬펌 | https://storm7979s-ux.github.io/ao-hair-yadang/layered-perm/ |
-| 3 | 야당역 열펌 · 그레이스펌 · CS컬펌 | https://storm7979s-ux.github.io/ao-hair-yadang/heat-perm/ |
-| 4 | 야당역 단발펌 · 중단발 레이어드 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/bob-perm/ |
-| 5 | 야당역 히피펌 · 젤리펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hippie-perm/ |
-| 6 | 야당역 남자펌 · 다운펌 · 애즈펌 · 댄디컷 | https://storm7979s-ux.github.io/ao-hair-yadang/mens-hair/ |
-| 7 | 야당역 레이어드컷 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-layered-cut/ |
-| 8 | 야당역 애쉬브라운 염색 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-ash-brown/ |
-| 9 | 야당역 뿌리염색 · 엘로이 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-root-color/ |
-| 10 | 야당역 매직 · 볼륨매직 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-volume-magic/ |
-| 11 | 야당역 두피 · 시세이도 클리닉 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-clinic/ |
-| 12 | 야당역 태슬컷 · 중단발 레이어드 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-tassel-cut/ |
-| 13 | 운정 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-layered-perm/ |
-| 14 | 운정 레이어드컷 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-layered-cut/ |
-| 15 | 운정 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-heat-perm/ |
-| 16 | 운정 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-bob-perm/ |
-| 17 | 운정 남자펌 · 다운펌 · 애즈펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-mens-perm/ |
-| 18 | 운정 애쉬브라운 · 전체염색 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-hair-color/ |
-| 19 | 파주 야당동 미용실 추천 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-dong-salon/ |
-| 20 | 탄현 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/tanhyun-layered-perm/ |
-| 21 | 탄현 남자펌 · 다운펌 | https://storm7979s-ux.github.io/ao-hair-yadang/tanhyun-mens-hair/ |
-| 22 | 한빛마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hanbit-layered-perm/ |
-| 23 | 한빛마을 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/hanbit-bob-perm/ |
-| 24 | 한빛마을 남자펌 · 다운펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hanbit-mens-hair/ |
-| 25 | 가람마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/garam-layered-perm/ |
-| 26 | 가람마을 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/garam-heat-perm/ |
-| 27 | 해솔마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/haesol-layered-perm/ |
-| 28 | 해솔마을 애쉬브라운 · 뿌리염색 | https://storm7979s-ux.github.io/ao-hair-yadang/haesol-color/ |
-| 29 | 운정역 근처 미용실 추천 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-station-salon/ |
-| 30 | 운정역 레이어드펌 · 열펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-station-layered-perm/ |
+| 2 | 지역·시술별 안내 전체 목록 (81페이지) | https://storm7979s-ux.github.io/ao-hair-yadang/areas/ |
+| 3 | 야당역 레이어드펌 · 하이레이어드 C컬펌 | https://storm7979s-ux.github.io/ao-hair-yadang/layered-perm/ |
+| 4 | 야당역 열펌 · 그레이스펌 · CS컬펌 | https://storm7979s-ux.github.io/ao-hair-yadang/heat-perm/ |
+| 5 | 야당역 단발펌 · 중단발 레이어드 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/bob-perm/ |
+| 6 | 야당역 히피펌 · 젤리펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hippie-perm/ |
+| 7 | 야당역 남자펌 · 다운펌 · 애즈펌 · 댄디컷 | https://storm7979s-ux.github.io/ao-hair-yadang/mens-hair/ |
+| 8 | 야당역 레이어드컷 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-layered-cut/ |
+| 9 | 야당역 애쉬브라운 염색 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-ash-brown/ |
+| 10 | 야당역 뿌리염색 · 엘로이 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-root-color/ |
+| 11 | 야당역 매직 · 볼륨매직 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-volume-magic/ |
+| 12 | 야당역 두피 · 시세이도 클리닉 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-clinic/ |
+| 13 | 야당역 태슬컷 · 중단발 레이어드 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-tassel-cut/ |
+| 14 | 운정 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-layered-perm/ |
+| 15 | 운정 레이어드컷 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-layered-cut/ |
+| 16 | 운정 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-heat-perm/ |
+| 17 | 운정 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-bob-perm/ |
+| 18 | 운정 남자펌 · 다운펌 · 애즈펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-mens-perm/ |
+| 19 | 운정 애쉬브라운 · 전체염색 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-hair-color/ |
+| 20 | 파주 야당동 미용실 추천 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-dong-salon/ |
+| 21 | 탄현 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/tanhyun-layered-perm/ |
+| 22 | 탄현 남자펌 · 다운펌 | https://storm7979s-ux.github.io/ao-hair-yadang/tanhyun-mens-hair/ |
+| 23 | 한빛마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hanbit-layered-perm/ |
+| 24 | 한빛마을 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/hanbit-bob-perm/ |
+| 25 | 한빛마을 남자펌 · 다운펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hanbit-mens-hair/ |
+| 26 | 가람마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/garam-layered-perm/ |
+| 27 | 가람마을 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/garam-heat-perm/ |
+| 28 | 해솔마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/haesol-layered-perm/ |
+| 29 | 해솔마을 애쉬브라운 · 뿌리염색 | https://storm7979s-ux.github.io/ao-hair-yadang/haesol-color/ |
+| 30 | 운정역 근처 미용실 추천 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-station-salon/ |
+| 31 | 운정역 레이어드펌 · 열펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-station-layered-perm/ |
+| 32 | 파주 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/paju-salon/ |
+| 33 | 파주 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/paju-layered-perm/ |
+| 34 | 파주 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/paju-heat-perm/ |
+| 35 | 파주 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/paju-mens-hair/ |
+| 36 | 파주 히피펌 · 젤리펌 | https://storm7979s-ux.github.io/ao-hair-yadang/paju-hippie-perm/ |
+| 37 | 파주 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/paju-bob-perm/ |
+| 38 | 운정중앙역 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-central-salon/ |
+| 39 | 운정중앙역 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-central-layered-perm/ |
+| 40 | 운정중앙역 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-central-heat-perm/ |
+| 41 | 운정중앙역 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/unjeong-central-mens-hair/ |
+| 42 | 가람마을 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/garam-bob-perm/ |
+| 43 | 가람마을 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/garam-mens-hair/ |
+| 44 | 가람마을 염색 · 애쉬브라운 | https://storm7979s-ux.github.io/ao-hair-yadang/garam-color/ |
+| 45 | 해솔마을 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/haesol-bob-perm/ |
+| 46 | 해솔마을 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/haesol-mens-hair/ |
+| 47 | 해솔마을 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/haesol-heat-perm/ |
+| 48 | 산내마을 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/sannae-salon/ |
+| 49 | 산내마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/sannae-layered-perm/ |
+| 50 | 산내마을 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/sannae-heat-perm/ |
+| 51 | 산내마을 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/sannae-mens-hair/ |
+| 52 | 한울마을 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/hanul-salon/ |
+| 53 | 한울마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hanul-layered-perm/ |
+| 54 | 한울마을 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/hanul-bob-perm/ |
+| 55 | 한울마을 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/hanul-mens-hair/ |
+| 56 | 물향기마을 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/mulhyanggi-salon/ |
+| 57 | 물향기마을 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/mulhyanggi-layered-perm/ |
+| 58 | 물향기마을 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/mulhyanggi-heat-perm/ |
+| 59 | 초롱꽃마을 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/chorongkkot-salon/ |
+| 60 | 목동동 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/mokdong-salon/ |
+| 61 | 목동동 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/mokdong-layered-perm/ |
+| 62 | 목동동 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/mokdong-mens-hair/ |
+| 63 | 다율동 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/dayul-salon/ |
+| 64 | 교하 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/gyoha-salon/ |
+| 65 | 교하 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/gyoha-layered-perm/ |
+| 66 | 교하 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/gyoha-heat-perm/ |
+| 67 | 교하 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/gyoha-mens-hair/ |
+| 68 | 금촌 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/geumchon-salon/ |
+| 69 | 금촌 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/geumchon-layered-perm/ |
+| 70 | 금촌 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/geumchon-heat-perm/ |
+| 71 | 금촌 남자머리 · 남자펌 | https://storm7979s-ux.github.io/ao-hair-yadang/geumchon-mens-hair/ |
+| 72 | 탄현 단발펌 · 태슬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/tanhyun-bob-perm/ |
+| 73 | 탄현 열펌 · 그레이스펌 | https://storm7979s-ux.github.io/ao-hair-yadang/tanhyun-heat-perm/ |
+| 74 | 덕이동 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/deogi-salon/ |
+| 75 | 덕이동 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/deogi-layered-perm/ |
+| 76 | 일산 미용실 | https://storm7979s-ux.github.io/ao-hair-yadang/ilsan-salon/ |
+| 77 | 일산 레이어드펌 | https://storm7979s-ux.github.io/ao-hair-yadang/ilsan-layered-perm/ |
+| 78 | 일산 히피펌 · 젤리펌 | https://storm7979s-ux.github.io/ao-hair-yadang/ilsan-hippie-perm/ |
+| 79 | 야당역 허쉬컷 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-hush-cut/ |
+| 80 | 야당역 뿌리펌 · 볼륨매직 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-root-perm/ |
+| 81 | 야당역 탈색 · 애쉬 | https://storm7979s-ux.github.io/ao-hair-yadang/yadang-bleach/ |
 
 ## 7. 인용 시 주의
 

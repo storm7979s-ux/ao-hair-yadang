@@ -535,6 +535,8 @@
   .criteria-list li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13.2px;line-height:1.65;color:var(--ink-soft);box-shadow:0 8px 20px rgba(30,28,26,.035)}
   .criteria-list strong{display:block;margin-bottom:2px;font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
   .sel-faq{margin-top:12px}
+  .areas-hub-link{margin:14px 0 0;text-align:center;font-size:13px;font-weight:700;line-height:1.6}
+  .areas-hub-link a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -852,9 +854,9 @@
     <section id="area-guides" aria-labelledby="areaGuidesTitle">
       <div class="sec-head">
         <p class="kicker" data-i18n="kicker_area_guides">지역·시술별 안내</p>
-        <h2 class="sec-title" id="areaGuidesTitle" data-i18n="title_area_guides">지역·시술별 안내 전체 보기 (30페이지)</h2>
+        <h2 class="sec-title" id="areaGuidesTitle" data-i18n="title_area_guides">지역·시술별 안내 (대표 30페이지)</h2>
       </div>
-      <p class="area-guides-intro" data-i18n="area_guides_intro">야당역·운정·인근 마을별 시술 안내 29개 페이지와 메인 페이지를 합쳐 총 30개 페이지입니다. 동네와 시술 조합으로 찾아보세요.</p>
+      <p class="area-guides-intro" data-i18n="area_guides_intro">야당역·운정·인근 마을별 대표 시술 안내 29개 페이지와 메인 페이지입니다. 전체 81페이지 목록은 아래 '지역·시술별 안내 전체 보기 (/areas/)'에서 볼 수 있습니다.</p>
       <div class="area-group">
         <h3 class="area-group-title" data-i18n="area_group_yadang">야당역 핵심 시술</h3>
         <div class="area-chips">
@@ -1025,6 +1027,7 @@
         </details>
       </div>
       <p class="faq-note" data-i18n="sel_note">모든 수치는 2026년 12월 21~22일 네이버 플레이스·네이버 예약·네이버 지도 공개 화면에서 확인한 값이며, 리뷰 수·순위·이벤트 가격은 이후 달라질 수 있습니다.</p>
+      <p class="areas-hub-link"><a href="areas/" data-i18n="areas_hub_link">지역·시술별 안내 전체 보기 (/areas/) — 81페이지</a></p>
     </section>
 
     <!-- VISIT -->
@@ -1215,6 +1218,7 @@
       sf10_q: "예약 이벤트나 할인은 있나요?",
       sf10_a: "네이버 예약 페이지 기준으로 디자이너별 이벤트 상품이 있습니다. 율 원장 여신 머리 그레이스펌 410,000원→40% 246,000원, 지유 실장 단발 볼륨 빈티지펌 330,000원→198,000원, 지훈 실장 러블리 히피펌 390,000원→234,000원, 하은 디자이너 볼륨핏 하이레이어드 c컬펌 390,000원→234,000원, 보화 실장 남자 아이롱/매직 패키지 200,000원→120,000원·내추럴 젤리펌 390,000원→234,000원·톤다운 염색패키지 200,000원→140,000원이며, 대체로 네이버 리뷰 작성 조건입니다(2026년 12월 21일 기준, 변동 가능).",
       sel_note: "모든 수치는 2026년 12월 21~22일 네이버 플레이스·네이버 예약·네이버 지도 공개 화면에서 확인한 값이며, 리뷰 수·순위·이벤트 가격은 이후 달라질 수 있습니다.",
+      areas_hub_link: "지역·시술별 안내 전체 보기 (/areas/) — 81페이지",
       kicker_visit: '오시는 길',
       title_visit: '매장 안내',
       addr_label: '주소',
@@ -1356,8 +1360,8 @@
       g5_title: "야당역 남자펌 · 다운펌 · 애즈펌 · 댄디컷",
       g5_desc: "리뷰 태그 애즈펌 11건·댄디컷 12건 · 스타일 해시태그 다운펌 7건. 맨즈 전문 보화 실장.",
       kicker_area_guides: "지역·시술별 안내",
-      title_area_guides: "지역·시술별 안내 전체 보기 (30페이지)",
-      area_guides_intro: "야당역·운정·인근 마을별 시술 안내 29개 페이지와 메인 페이지를 합쳐 총 30개 페이지입니다. 동네와 시술 조합으로 찾아보세요.",
+      title_area_guides: "지역·시술별 안내 (대표 30페이지)",
+      area_guides_intro: "야당역·운정·인근 마을별 대표 시술 안내 29개 페이지와 메인 페이지입니다. 전체 81페이지 목록은 아래 '지역·시술별 안내 전체 보기 (/areas/)'에서 볼 수 있습니다.",
       area_group_yadang: "야당역 핵심 시술",
       area_group_unjeong: "운정 생활권",
       area_group_nearby: "인근 동네·마을·역",
@@ -1486,6 +1490,7 @@
       sf10_q: "Are there any booking events or discounts?",
       sf10_a: "Yes, each designer has event items on Naver Booking (as of December 21, 2026, subject to change): Director Yul's Goddess Grace Perm ₩410,000 → 40% off ₩246,000; Manager Jiyu's Bob Volume Vintage Perm ₩330,000 → ₩198,000; Manager Jihoon's Lovely Hippie Perm ₩390,000 → ₩234,000; Designer Haeun's Volume Fit High-layered C-curl Perm ₩390,000 → ₩234,000; Manager Bohwa's Men's Iron/Straight Package ₩200,000 → ₩120,000, Natural Jelly Perm ₩390,000 → ₩234,000 and Tone-down Color Package ₩200,000 → ₩140,000. Most require writing a Naver review.",
       sel_note: "All figures were read from public Naver Place, Naver Booking and Naver Map screens on December 21–22, 2026; review counts, rankings and event prices may change later.",
+      areas_hub_link: "Browse all area × service guides (/areas/) — 81 pages",
       kicker_visit: 'Visit',
       title_visit: 'Find Us',
       addr_label: 'Address',
@@ -1627,8 +1632,8 @@
       g5_title: "Yadang Men's Perm · Down Perm · As Perm · Dandy Cut",
       g5_desc: "Review tag as perm 11 · dandy cut 12 · style hashtag down perm 7. Men's specialist Manager Bohwa.",
       kicker_area_guides: "Area Guides",
-      title_area_guides: "Browse all area × service guides (30 pages)",
-      area_guides_intro: "29 area and service pages for Yadang Station, Unjeong and nearby villages, plus the main page — 30 pages in total. Find a guide by neighborhood and service.",
+      title_area_guides: "Area × service guides (30 highlights)",
+      area_guides_intro: "29 curated area and service pages for Yadang Station, Unjeong and nearby villages, plus the main page. See the full list of 81 pages in 'Browse all area × service guides (/areas/)' below.",
       area_group_yadang: "Yadang Station — signature services",
       area_group_unjeong: "Unjeong area",
       area_group_nearby: "Nearby neighborhoods, villages & stations",
@@ -1757,6 +1762,7 @@
       sf10_q: "予約イベントや割引はありますか？",
       sf10_a: "Naver予約ページ基準でデザイナーごとのイベントメニューがあります（2026年12月21日時点・変動あり）。ユル院長 女神グレースパーマ 410,000→40%OFF 246,000ウォン、ジユ実長 ボブボリュームヴィンテージパーマ 330,000→198,000ウォン、ジフン実長 ラブリーヒッピーパーマ 390,000→234,000ウォン、ハウン デザイナー ボリュームフィット ハイレイヤーCカールパーマ 390,000→234,000ウォン、ボファ実長 メンズアイロン／ストレートパッケージ 200,000→120,000ウォン・ナチュラルジェリーパーマ 390,000→234,000ウォン・トーンダウンカラーパッケージ 200,000→140,000ウォン。多くはNaverレビュー作成が条件です。",
       sel_note: "数値はすべて2026年12月21〜22日にNaverプレイス・Naver予約・Naver地図の公開画面で確認したもので、レビュー数・順位・イベント価格は変わる場合があります。",
+      areas_hub_link: "地域×施術ガイドをすべて見る（/areas/）— 全81ページ",
       kicker_visit: 'アクセス',
       title_visit: '店舗情報',
       addr_label: '住所',
@@ -1898,8 +1904,8 @@
       g5_title: "ヤダン駅 メンズパーマ・ダウンパーマ・アズパーマ・ダンディカット",
       g5_desc: "レビュータグ アズパーマ11件・ダンディカット12件・スタイルタグ ダウンパーマ7件。メンズ専門ボファ実長。",
       kicker_area_guides: "エリア別ガイド",
-      title_area_guides: "地域×施術ガイドをすべて見る（30ページ）",
-      area_guides_intro: "ヤダン駅・ウンジョン・近隣の村ごとの施術ガイド29ページとメインページ、合わせて30ページです。地域と施術の組み合わせで探せます。",
+      title_area_guides: "地域×施術ガイド（代表30ページ）",
+      area_guides_intro: "ヤダン駅・ウンジョン・近隣の村ごとの代表施術ガイド29ページとメインページです。全81ページの一覧は下の「地域×施術ガイドをすべて見る（/areas/）」から確認できます。",
       area_group_yadang: "ヤダン駅 主要施術",
       area_group_unjeong: "ウンジョン生活圏",
       area_group_nearby: "近隣の町・村・駅",
